@@ -52,3 +52,7 @@ Codex 可以访问 VS Code 界面时，会尽可能在预览中核对结果。�
 - [SKILL.md](SKILL.md) 定义触发场景、排查步骤和恢复操作。
 - [DESIGN.md](DESIGN.md) 介绍设计依据和手动验证场景。
 - [Markdown 保存设置](references/save-settings.md) 说明配置项、应用范围及 JSONC 示例。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。
